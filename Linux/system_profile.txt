@@ -1,0 +1,32 @@
+SYSTEM PROFILE
+
+Project: Developer Ecosystem Portfolio
+
+Environment Information
+
+- Terminal: Git Bash
+- Shell: Bash
+- Host Operating System: Windows
+- Environment: Git for Windows
+
+System Commands
+
+The following commands were executed:
+
+1. "whoami" – Displays the current username.
+2. "pwd" – Displays the current working directory.
+3. "uname -a" – Displays system information.
+4. "bash --version" – Displays Bash version.
+5. "date" – Displays current date and time.
+6. "hostname" – Displays computer name.
+7. "df -h" – Displays disk information.
+8. "ls -la" – Lists directory contents.
+9. "id" – Displays user identity information.
+
+Output Documentation
+
+All command outputs are saved in "commands_output.txt".
+
+Note
+
+Git Bash provides a Bash-compatible command-line environment on Windows. It is not a full Linux distribution.z-

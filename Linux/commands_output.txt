@@ -1,0 +1,34 @@
+===== USER =====
+OMEN
+===== DIRECTORY =====
+/c/Users/OMEN/Desktop/DeveloperPortfolio/DeveloperPortfolio
+===== SYSTEM =====
+MINGW64_NT-10.0-26300 JAI 3.6.10-5a1665c8.x86_64 2026-09-28 10:40 UTC x86_64 Msys
+===== BASH VERSION =====
+GNU bash, version 5.3.15(2)-release (x86_64-pc-cygwin)
+Copyright (C) 2025 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+
+This is free software; you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
+===== DATE =====
+Sat Nov 28 15:58:43 IST 2026
+===== HOSTNAME =====
+JAI
+===== DISK =====
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  464G  167G  298G  36% /
+D:                    489G  425M  488G   1% /d
+===== FILES =====
+total 9
+drwxr-xr-x 1 OMEN 197609  0 Nov 28 14:43 ./
+drwxr-xr-x 1 OMEN 197609  0 Nov 28 14:39 ../
+drwxr-xr-x 1 OMEN 197609  0 Nov 28 14:39 .git/
+drwxr-xr-x 1 OMEN 197609  0 Nov 28 14:42 API/
+drwxr-xr-x 1 OMEN 197609  0 Nov 28 14:46 Linux/
+drwxr-xr-x 1 OMEN 197609  0 Nov 28 14:42 Portfolio/
+-rw-r--r-- 1 OMEN 197609 62 Nov 28 14:39 README.md
+drwxr-xr-x 1 OMEN 197609  0 Nov 28 14:43 Screenshots/
+drwxr-xr-x 1 OMEN 197609  0 Nov 28 14:42 ShellScripts/
+===== USER ID =====
+uid=197609(OMEN) gid=197609 groups=197609
