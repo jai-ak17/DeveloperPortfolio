@@ -102,6 +102,44 @@ Technologies Used
 
 
 
+
+
+
+
+\## Project Structure
+
+
+
+```text
+
+DeveloperPortfolio/
+
+├── Linux/
+
+├── ShellScripts/
+
+│   ├── Systeminfo.sh
+
+│   ├── file\_backup.sh
+
+│   └── file\_organizer.sh
+
+├── API/
+
+├── Portfolio/
+
+│   ├── Resume.md
+
+│   └── career\_roadmap.md
+
+├── Screenshots/
+
+├── .gitignore
+
+└── README.md
+
+
+
 \---
 
 
